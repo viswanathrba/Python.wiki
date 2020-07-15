@@ -1,1 +1,1 @@
-Welcome to the Python wiki!
+https://www.linuxvmimages.com/images/centos-7/
